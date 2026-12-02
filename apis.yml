@@ -1,0 +1,27 @@
+aid: getfreecarcheck-co-uk
+name: GetFreeCarCheck
+description: 'GetFreeCarCheck is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/getfreecarcheck-co-uk/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-02'
+modified: '2026-12-02'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://getfreecarcheck.co.uk/developers
+- type: Documentation
+  url: https://getfreecarcheck.co.uk/developers/docs
+x-submission-notes: GetFreeCarCheck UK car data API
+x-submission-probe: ROOT 200 142010B; NONSENSE 404 92594B; DOCS 200 156229B
